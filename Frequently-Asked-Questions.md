@@ -1,0 +1,16 @@
+## Windows pops up a warning about the batch file
+* This is because the batch file might not have developed a 'reputation' yet. You should be able to hit 'More Info' then 'Run Anyway'.
+* To stop it from happening again for the file, you can Right Click > Properties > Look for "Unblock" at the bottom and check that, then hit OK.
+
+## I'm getting an error such as "Cannot add type. Definition of new types is not supported in this language mode."
+This means PowerShell has  "Constrained Language Mode" enabled. From my knowledge there are 3 main ways constrained language mode might be enabled:
+* Having any AppLocker script rules set up
+* Having the  `__PSLockDownPolicy` environment variable set. I have a video where I go into more detail about that [here](https://youtu.be/zW69MisrsWk?t=142) (linked to timestamp).
+* Having a Windows Defender Application Control policy set up (Also Smart App Control enabled, which uses WDAC)
+
+## I'm getting an error like "setting is overridden by a policy defined at a more specific scope"
+You probably have a group policy set at the user policy or machine policy level that defines an execution policy.
+
+You can do this command to see which policies are applied at what levels: `Get-ExecutionPolicy -List`
+
+I also discuss execution policy and how to change it in the same video mentioned before, linked [here](https://youtu.be/zW69MisrsWk?t=262) to the timestamp.
