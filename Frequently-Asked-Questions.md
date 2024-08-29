@@ -1,3 +1,6 @@
+## Can I run this on Windows 7?
+You can try.  You'll apparently need to install [Windows Management Framework 5.1](https://www.microsoft.com/en-us/download/details.aspx?id=54616) which includes a newer required version of PowerShell than what is included with Windows 7. I don't guarantee that it will work though.
+
 ## Windows pops up a warning about the batch file
 * This is because the batch file might not have developed a 'reputation' yet. You should be able to hit 'More Info' then 'Run Anyway'.
 * To stop it from happening again for the file, you can Right Click > Properties > Look for "Unblock" at the bottom and check that, then hit OK.
