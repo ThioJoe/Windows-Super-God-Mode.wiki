@@ -11,7 +11,9 @@ You can try.  You'll apparently need to install [Windows Management Framework 5.
 You technically don't. Only the `.ps1` file is truly necessary, because that is the actual program. The `.bat` file is just for convenience to make the .ps1 file easier to run, but the `.ps1` file can be run manually with the instructions in the ReadMe - it's just an extra command in PowerShell.
 
 ### What's the Zip file download for, and do I need the 'Extra' stuff?
-On the releases page you might notice there are also downloads for `Source Code (zip)` and `Source code (tar.gz)`. These are automatically added to the list of downloads by GitHub when creating a "release", and you can ignore them. Also on the main repo page, there are folders like "Extra Tools" and "Extra Data" that are not necessary, they are just for anyone who finds them interesting.
+On the releases page you might notice there are also downloads for `Source Code (zip)` and `Source code (tar.gz)`. These are automatically added to the list of downloads by GitHub when creating a "release", and you can ignore them. They're basically a snapshot of the whole repo at the time of the release.
+
+Also on the main repo page, there are folders like "Extra Tools" and "Extra Data" that are not necessary, they are just for anyone who finds them interesting.
 
 ---
 
